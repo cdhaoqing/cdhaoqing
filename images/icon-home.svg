@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Smart home icon">
+  <path d="M8 30L32 10l24 20v22a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z" fill="#0b2a4a"/>
+  <rect x="26" y="36" width="12" height="20" fill="#ff6a00"/>
+  <circle cx="44" cy="30" r="5" fill="#eaf2fb"/>
+</svg>

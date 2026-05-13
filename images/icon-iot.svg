@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="IoT icon">
+  <circle cx="32" cy="32" r="10" fill="#ff6a00"/>
+  <circle cx="12" cy="20" r="7" fill="#0b2a4a"/>
+  <circle cx="52" cy="20" r="7" fill="#0b2a4a"/>
+  <circle cx="12" cy="46" r="7" fill="#0b2a4a"/>
+  <circle cx="52" cy="46" r="7" fill="#0b2a4a"/>
+  <path d="M20 24l6 4M44 24l-6 4M20 40l6-4M44 40l-6-4" stroke="#005a9c" stroke-width="3" fill="none"/>
+</svg>
